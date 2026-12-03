@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "name": "ICARO",
+    "tagline": "Collettivo creativo · Artsy · Live Show · Community",
+    "handle": "@icaro_group",
+    "logo": "assets/logo-icaro.png"
+  },
+  "links": [
+    {
+      "id": "instagram",
+      "title": "Instagram · @icaro_group",
+      "subtitle": "Eventi, locandine, community e aggiornamenti",
+      "url": "https://www.instagram.com/icaro_group/",
+      "icon": "instagram",
+      "primary": true,
+      "active": true
+    },
+    {
+      "id": "open-call",
+      "title": "Open Call Collaborazioni",
+      "subtitle": "Partecipa ad Artsy, Icaro Live Show o proponi un'idea",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdaNhRoSw9db6dDyh7dwTiLAeFlqJ3e0lHoPMZ2fyUlEzEbGg/viewform",
+      "icon": "sparkles",
+      "primary": false,
+      "active": true
+    },
+    {
+      "id": "satispay",
+      "title": "Supporta Icaro su Satispay",
+      "subtitle": "Contributo libero per sostenere materiali ed eventi",
+      "url": "https://web.satispay.com/download/qrcode/S6Y-SVN--CF958A94-29D3-48B2-8AE5-70D820342215?locale=en",
+      "icon": "heart",
+      "primary": false,
+      "active": true
+    }
+  ]
+}
