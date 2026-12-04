@@ -1,7 +1,7 @@
 {
   "brand": {
     "name": "ICARO",
-    "tagline": "Collettivo creativo · Artsy · Live Show · Community",
+    "tagline": "movimento culturale",
     "handle": "@icaro_group",
     "logo": "assets/logo-icaro.png"
   },
@@ -18,7 +18,7 @@
     {
       "id": "open-call",
       "title": "Open Call Collaborazioni",
-      "subtitle": "Partecipa ad Artsy, Icaro Live Show o proponi un'idea",
+      "subtitle": "Proponi un'idea o una collaborazione",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdaNhRoSw9db6dDyh7dwTiLAeFlqJ3e0lHoPMZ2fyUlEzEbGg/viewform",
       "icon": "sparkles",
       "primary": false,
