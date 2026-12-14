@@ -6,7 +6,7 @@
       "id": "07-stella-antro",
       "code": "#07",
       "category": "Poster A3",
-      "title": "Stella di Antro",
+      "title": "Il sole di Artsy",
       "event": "Artsy @ Spazio Antro",
       "date": "2026-11-14",
       "series": "Antro",
@@ -15,7 +15,12 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/07-stella-antro.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DfkB6GsuX_m/",
-      "tags": ["antro", "stella", "illustrazione", "pittura"],
+      "tags": [
+        "antro",
+        "sole",
+        "illustrazione",
+        "pittura"
+      ],
       "credits": [
         {
           "artist_id": "agatago",
@@ -40,7 +45,12 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/06-artsy-antro.webp",
       "ig_post": "https://www.instagram.com/antro_torino/p/Dg2-SA4RMsX/",
-      "tags": ["antro", "astronauta", "illustrazione", "inchiostro"],
+      "tags": [
+        "antro",
+        "astronauta",
+        "illustrazione",
+        "inchiostro"
+      ],
       "credits": [
         {
           "artist_id": "virginia",
@@ -65,7 +75,12 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/05-artsy-casa.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DfKiGpmDlIC/",
-      "tags": ["casa", "collage", "stelle", "righe"],
+      "tags": [
+        "casa",
+        "collage",
+        "stelle",
+        "righe"
+      ],
       "credits": [
         {
           "artist_id": "samanthadinnella",
@@ -90,7 +105,12 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/04-ritratto-stella.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DZKD3zFiFtN/",
-      "tags": ["parco", "ritratto", "illustrazione", "stella"],
+      "tags": [
+        "parco",
+        "ritratto",
+        "illustrazione",
+        "stella"
+      ],
       "credits": [
         {
           "artist_id": "cillinanc",
@@ -115,7 +135,12 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/01-mano-tesa.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DYKir_8CumV/",
-      "tags": ["illustrazione", "china", "pastello", "stelle"],
+      "tags": [
+        "illustrazione",
+        "china",
+        "pastello",
+        "stelle"
+      ],
       "credits": [
         {
           "artist_id": "ferdinandomostruoso",
@@ -140,7 +165,11 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/02-stella-rossa.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DXhn3SjjuDd/",
-      "tags": ["parco", "stella-rossa", "illustrazione"],
+      "tags": [
+        "parco",
+        "stella-rossa",
+        "illustrazione"
+      ],
       "credits": [
         {
           "artist_id": "archiviosava",
@@ -165,7 +194,11 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/03-figura-rosa.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DWJIFI2DRZ2/",
-      "tags": ["grafica", "petrolio", "stelle"],
+      "tags": [
+        "grafica",
+        "petrolio",
+        "stelle"
+      ],
       "credits": [
         {
           "artist_id": "spazioduemila",
