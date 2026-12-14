@@ -3,10 +3,35 @@
   "collection_title": "Collana Poster Artsy · Edizione A3",
   "items": [
     {
+      "id": "07-stella-antro",
+      "code": "#07",
+      "category": "Poster A3",
+      "title": "Stella di Antro",
+      "event": "Artsy @ Spazio Antro",
+      "date": "2026-11-14",
+      "series": "Antro",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/07-stella-antro.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DfkB6GsuX_m/",
+      "tags": ["antro", "stella", "illustrazione", "pittura"],
+      "credits": [
+        {
+          "artist_id": "agatago",
+          "role": "Illustrazione / Art"
+        },
+        {
+          "artist_id": "isshue",
+          "role": "Grafica"
+        }
+      ]
+    },
+    {
       "id": "06-artsy-antro",
       "code": "#06",
       "category": "Poster A3",
-      "title": "Artsy Antro · 19 Dicembre",
+      "title": "Astronauta",
       "event": "Artsy @ Spazio Antro",
       "date": "2026-12-19",
       "series": "Antro",
@@ -15,11 +40,15 @@
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/06-artsy-antro.webp",
       "ig_post": "https://www.instagram.com/antro_torino/p/Dg2-SA4RMsX/",
-      "tags": ["antro", "dicembre", "illustrazione", "inchiostro"],
+      "tags": ["antro", "astronauta", "illustrazione", "inchiostro"],
       "credits": [
         {
+          "artist_id": "virginia",
+          "role": "Illustrazione / Art"
+        },
+        {
           "artist_id": "simo_frongia",
-          "role": "Illustrazione & Grafica"
+          "role": "Grafica"
         }
       ]
     },
@@ -27,7 +56,7 @@
       "id": "05-artsy-casa",
       "code": "#05",
       "category": "Poster A3",
-      "title": "Artsy Casa",
+      "title": "La marcia degli artisti",
       "event": "Artsy Casa",
       "date": "2026-10-31",
       "series": "Casa",
@@ -52,7 +81,7 @@
       "id": "04-ritratto-stella",
       "code": "#04",
       "category": "Poster A3",
-      "title": "Ritratto con la stella",
+      "title": "Fancilla",
       "event": "Artsy al Parco · Terza Edizione",
       "date": "2026-06-04",
       "series": "Parco",
@@ -118,7 +147,7 @@
           "role": "Illustrazione / Art"
         },
         {
-          "artist_id": "32gasp",
+          "artist_id": "spazioduemila",
           "role": "Grafica"
         }
       ]
@@ -127,19 +156,19 @@
       "id": "03-figura-rosa",
       "code": "#03",
       "category": "Poster A3",
-      "title": "Figura rosa",
-      "event": "Artsy Monday",
+      "title": "Tizio con siga",
+      "event": "Artsy",
       "date": "2026-03-21",
-      "series": "Monday",
+      "series": null,
       "format": "Poster A3 · 297 × 420 mm",
       "status": "available",
       "status_label": "In stampa · 19 Dic",
       "image": "../assets/posters/03-figura-rosa.webp",
       "ig_post": "https://www.instagram.com/icaro_group/p/DWJIFI2DRZ2/",
-      "tags": ["monday", "grafica", "petrolio", "stelle"],
+      "tags": ["grafica", "petrolio", "stelle"],
       "credits": [
         {
-          "artist_id": "32gasp",
+          "artist_id": "spazioduemila",
           "role": "Grafica & Visual"
         }
       ]

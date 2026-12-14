@@ -2,6 +2,86 @@
   "updated_at": "2026-12-14",
   "artists": [
     {
+      "id": "virginia",
+      "name": "Virginia",
+      "handle": "@il.mio.muro.noneradisponibile",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Illustratrice · autrice di Astronauta per Artsy @ Spazio Antro.",
+      "accent": "#2E2E35",
+      "initials": "VI",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @il.mio.muro.noneradisponibile",
+          "url": "https://www.instagram.com/il.mio.muro.noneradisponibile/"
+        }
+      ]
+    },
+    {
+      "id": "agatago",
+      "name": "Agata",
+      "handle": "@_agatago_",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Illustratrice · autrice di Stella di Antro per Artsy.",
+      "accent": "#D97426",
+      "initials": "AG",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @_agatago_",
+          "url": "https://www.instagram.com/_agatago_/"
+        }
+      ]
+    },
+    {
+      "id": "samanthadinnella",
+      "name": "Samantha D'Innella",
+      "handle": "@samanthadinnella",
+      "roles": ["Art", "Grafica", "Artsy"],
+      "bio": "Co-direzione Artsy, collage e grafica per il collettivo Icaro.",
+      "accent": "#166F9E",
+      "initials": "SD",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @samanthadinnella",
+          "url": "https://www.instagram.com/samanthadinnella/"
+        }
+      ]
+    },
+    {
+      "id": "simo_frongia",
+      "name": "Simone Frongia",
+      "handle": "@simo_frongia",
+      "roles": ["Grafica", "Musica"],
+      "bio": "Grafica locandine e area musica per Artsy · Icaro.",
+      "accent": "#18181B",
+      "initials": "SF",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @simo_frongia",
+          "url": "https://www.instagram.com/simo_frongia/"
+        }
+      ]
+    },
+    {
+      "id": "cillinanc",
+      "name": "Lucilla",
+      "handle": "@cillinanc",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Illustratrice e DJ · autrice di Fancilla per Artsy al Parco.",
+      "accent": "#243B8A",
+      "initials": "LU",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @cillinanc",
+          "url": "https://www.instagram.com/cillinanc/"
+        }
+      ]
+    },
+    {
       "id": "ferdinandomostruoso",
       "name": "Ferdinando Mostruoso",
       "handle": "@ferdinandomostruoso",
@@ -19,12 +99,12 @@
     },
     {
       "id": "archiviosava",
-      "name": "SAVA (Marco)",
+      "name": "Marco Sava",
       "handle": "@archiviosava",
       "roles": ["Illustrazione", "Art"],
       "bio": "Artist & illustrator · Torino. Autore di Stella rossa per Artsy al Parco.",
       "accent": "#C92434",
-      "initials": "SV",
+      "initials": "MS",
       "links": [
         {
           "type": "instagram",
@@ -34,29 +114,13 @@
       ]
     },
     {
-      "id": "32gasp",
-      "name": "Gas",
-      "handle": "@32gasp",
-      "roles": ["Grafica", "Visual"],
-      "bio": "Roba visiva · grafica e visual per Artsy Monday e Artsy al Parco.",
-      "accent": "#2E6268",
-      "initials": "GA",
-      "links": [
-        {
-          "type": "instagram",
-          "label": "Instagram · @32gasp",
-          "url": "https://www.instagram.com/32gasp/"
-        }
-      ]
-    },
-    {
       "id": "spazioduemila",
-      "name": "Spazio Duemila",
+      "name": "Cristian Gasparetto",
       "handle": "@spazioduemila",
       "roles": ["Grafica", "Visual"],
-      "bio": "Impaginazione grafica e visual design per le edizioni Artsy.",
-      "accent": "#27272A",
-      "initials": "S2",
+      "bio": "Grafica, visual design e fotografia · Spazio Duemila per Artsy.",
+      "accent": "#2E6268",
+      "initials": "CG",
       "links": [
         {
           "type": "instagram",
@@ -66,50 +130,18 @@
       ]
     },
     {
-      "id": "cillinanc",
-      "name": "Cilla",
-      "handle": "@cillinanc",
-      "roles": ["Illustrazione", "Art"],
-      "bio": "Illustratrice e DJ · autrice di Ritratto con la stella per Artsy al Parco.",
-      "accent": "#243B8A",
-      "initials": "CI",
+      "id": "isshue",
+      "name": "Isshue",
+      "handle": "@_isshue__",
+      "roles": ["Grafica"],
+      "bio": "Grafica e composizione tipografica per Artsy @ Spazio Antro.",
+      "accent": "#1F4F3E",
+      "initials": "IS",
       "links": [
         {
           "type": "instagram",
-          "label": "Instagram · @cillinanc",
-          "url": "https://www.instagram.com/cillinanc/"
-        }
-      ]
-    },
-    {
-      "id": "samanthadinnella",
-      "name": "Sam",
-      "handle": "@samanthadinnella",
-      "roles": ["Art", "Grafica", "Artsy"],
-      "bio": "Co-direzione Artsy, collage e grafica per il collettivo Icaro.",
-      "accent": "#166F9E",
-      "initials": "SM",
-      "links": [
-        {
-          "type": "instagram",
-          "label": "Instagram · @samanthadinnella",
-          "url": "https://www.instagram.com/samanthadinnella/"
-        }
-      ]
-    },
-    {
-      "id": "simo_frongia",
-      "name": "Simo",
-      "handle": "@simo_frongia",
-      "roles": ["Art", "Grafica", "Musica"],
-      "bio": "Illustrazione, grafica locandine e area musica per Artsy · Icaro.",
-      "accent": "#18181B",
-      "initials": "SF",
-      "links": [
-        {
-          "type": "instagram",
-          "label": "Instagram · @simo_frongia",
-          "url": "https://www.instagram.com/simo_frongia/"
+          "label": "Instagram · @_isshue__",
+          "url": "https://www.instagram.com/_isshue__/"
         }
       ]
     }
