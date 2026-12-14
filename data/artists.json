@@ -1,0 +1,117 @@
+{
+  "updated_at": "2026-12-14",
+  "artists": [
+    {
+      "id": "ferdinandomostruoso",
+      "name": "Ferdinando Mostruoso",
+      "handle": "@ferdinandomostruoso",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Illustratore · autore dell'opera originale Mano tesa per Artsy.",
+      "accent": "#C97B63",
+      "initials": "FM",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @ferdinandomostruoso",
+          "url": "https://www.instagram.com/ferdinandomostruoso/"
+        }
+      ]
+    },
+    {
+      "id": "archiviosava",
+      "name": "SAVA (Marco)",
+      "handle": "@archiviosava",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Artist & illustrator · Torino. Autore di Stella rossa per Artsy al Parco.",
+      "accent": "#C92434",
+      "initials": "SV",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @archiviosava",
+          "url": "https://www.instagram.com/archiviosava/"
+        }
+      ]
+    },
+    {
+      "id": "32gasp",
+      "name": "Gas",
+      "handle": "@32gasp",
+      "roles": ["Grafica", "Visual"],
+      "bio": "Roba visiva · grafica e visual per Artsy Monday e Artsy al Parco.",
+      "accent": "#2E6268",
+      "initials": "GA",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @32gasp",
+          "url": "https://www.instagram.com/32gasp/"
+        }
+      ]
+    },
+    {
+      "id": "spazioduemila",
+      "name": "Spazio Duemila",
+      "handle": "@spazioduemila",
+      "roles": ["Grafica", "Visual"],
+      "bio": "Impaginazione grafica e visual design per le edizioni Artsy.",
+      "accent": "#27272A",
+      "initials": "S2",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @spazioduemila",
+          "url": "https://www.instagram.com/spazioduemila/"
+        }
+      ]
+    },
+    {
+      "id": "cillinanc",
+      "name": "Cilla",
+      "handle": "@cillinanc",
+      "roles": ["Illustrazione", "Art"],
+      "bio": "Illustratrice e DJ · autrice di Ritratto con la stella per Artsy al Parco.",
+      "accent": "#243B8A",
+      "initials": "CI",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @cillinanc",
+          "url": "https://www.instagram.com/cillinanc/"
+        }
+      ]
+    },
+    {
+      "id": "samanthadinnella",
+      "name": "Sam",
+      "handle": "@samanthadinnella",
+      "roles": ["Art", "Grafica", "Artsy"],
+      "bio": "Co-direzione Artsy, collage e grafica per il collettivo Icaro.",
+      "accent": "#166F9E",
+      "initials": "SM",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @samanthadinnella",
+          "url": "https://www.instagram.com/samanthadinnella/"
+        }
+      ]
+    },
+    {
+      "id": "simo_frongia",
+      "name": "Simo",
+      "handle": "@simo_frongia",
+      "roles": ["Art", "Grafica", "Musica"],
+      "bio": "Illustrazione, grafica locandine e area musica per Artsy · Icaro.",
+      "accent": "#18181B",
+      "initials": "SF",
+      "links": [
+        {
+          "type": "instagram",
+          "label": "Instagram · @simo_frongia",
+          "url": "https://www.instagram.com/simo_frongia/"
+        }
+      ]
+    }
+  ]
+}

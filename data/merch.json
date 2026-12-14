@@ -1,0 +1,148 @@
+{
+  "updated_at": "2026-12-14",
+  "collection_title": "Collana Poster Artsy · Edizione A3",
+  "items": [
+    {
+      "id": "06-artsy-antro",
+      "code": "#06",
+      "category": "Poster A3",
+      "title": "Artsy Antro · 19 Dicembre",
+      "event": "Artsy @ Spazio Antro",
+      "date": "2026-12-19",
+      "series": "Antro",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/06-artsy-antro.webp",
+      "ig_post": "https://www.instagram.com/antro_torino/p/Dg2-SA4RMsX/",
+      "tags": ["antro", "dicembre", "illustrazione", "inchiostro"],
+      "credits": [
+        {
+          "artist_id": "simo_frongia",
+          "role": "Illustrazione & Grafica"
+        }
+      ]
+    },
+    {
+      "id": "05-artsy-casa",
+      "code": "#05",
+      "category": "Poster A3",
+      "title": "Artsy Casa",
+      "event": "Artsy Casa",
+      "date": "2026-10-31",
+      "series": "Casa",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/05-artsy-casa.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DfKiGpmDlIC/",
+      "tags": ["casa", "collage", "stelle", "righe"],
+      "credits": [
+        {
+          "artist_id": "samanthadinnella",
+          "role": "Art & Grafica"
+        },
+        {
+          "artist_id": "simo_frongia",
+          "role": "Grafica"
+        }
+      ]
+    },
+    {
+      "id": "04-ritratto-stella",
+      "code": "#04",
+      "category": "Poster A3",
+      "title": "Ritratto con la stella",
+      "event": "Artsy al Parco · Terza Edizione",
+      "date": "2026-06-04",
+      "series": "Parco",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/04-ritratto-stella.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DZKD3zFiFtN/",
+      "tags": ["parco", "ritratto", "illustrazione", "stella"],
+      "credits": [
+        {
+          "artist_id": "cillinanc",
+          "role": "Illustrazione / Art"
+        },
+        {
+          "artist_id": "spazioduemila",
+          "role": "Grafica"
+        }
+      ]
+    },
+    {
+      "id": "01-mano-tesa",
+      "code": "#01",
+      "category": "Poster A3",
+      "title": "Mano tesa",
+      "event": "Artsy · Laboratorio DIY",
+      "date": "2026-05-10",
+      "series": "Lab",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/01-mano-tesa.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DYKir_8CumV/",
+      "tags": ["illustrazione", "china", "pastello", "stelle"],
+      "credits": [
+        {
+          "artist_id": "ferdinandomostruoso",
+          "role": "Illustrazione / Art"
+        },
+        {
+          "artist_id": "spazioduemila",
+          "role": "Grafica"
+        }
+      ]
+    },
+    {
+      "id": "02-stella-rossa",
+      "code": "#02",
+      "category": "Poster A3",
+      "title": "Stella rossa",
+      "event": "Artsy al Parco",
+      "date": "2026-04-24",
+      "series": "Parco",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/02-stella-rossa.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DXhn3SjjuDd/",
+      "tags": ["parco", "stella-rossa", "illustrazione"],
+      "credits": [
+        {
+          "artist_id": "archiviosava",
+          "role": "Illustrazione / Art"
+        },
+        {
+          "artist_id": "32gasp",
+          "role": "Grafica"
+        }
+      ]
+    },
+    {
+      "id": "03-figura-rosa",
+      "code": "#03",
+      "category": "Poster A3",
+      "title": "Figura rosa",
+      "event": "Artsy Monday",
+      "date": "2026-03-21",
+      "series": "Monday",
+      "format": "Poster A3 · 297 × 420 mm",
+      "status": "available",
+      "status_label": "In stampa · 19 Dic",
+      "image": "../assets/posters/03-figura-rosa.webp",
+      "ig_post": "https://www.instagram.com/icaro_group/p/DWJIFI2DRZ2/",
+      "tags": ["monday", "grafica", "petrolio", "stelle"],
+      "credits": [
+        {
+          "artist_id": "32gasp",
+          "role": "Grafica & Visual"
+        }
+      ]
+    }
+  ]
+}

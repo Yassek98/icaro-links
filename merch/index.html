@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICARO · Merch e Artisti</title>
+  <meta name="description" content="Collana poster Artsy, merch ICARO, crediti e profili Instagram degli artisti." />
+  <meta name="theme-color" content="#FAF8F5" />
+  <link rel="icon" type="image/png" href="../assets/logo-icaro.png" />
+  <style>
+    :root {
+      --bg: #F4F1EC;
+      --surface: #FFFDFA;
+      --surface-soft: #EAE5DC;
+      --ink: #0F0F12;
+      --muted: #66635E;
+      --border: #18181B;
+      --border-soft: rgba(15, 15, 18, 0.14);
+      --accent-hover: #1C1C22;
+      --shadow: 0 10px 30px rgba(15, 15, 18, 0.06);
+      --radius-card: 24px;
+      --radius-btn: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(15, 15, 18, 0.035), transparent 40%),
+        radial-gradient(circle at 82% 88%, rgba(15, 15, 18, 0.035), transparent 42%),
+        var(--bg);
+      color: var(--ink);
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 48px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 520px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Top bar */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.80rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 130ms ease, box-shadow 130ms ease, background-color 130ms ease;
+    }
+
+    .pill-btn:hover,
+    .pill-btn:focus-visible {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(15, 15, 18, 0.09);
+      outline: none;
+    }
+
+    .brand-mini {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+
+    .brand-mini img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+
+    .brand-mini span {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    /* Intro header */
+    .hero {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 20px 18px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .hero p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.45;
+      max-width: 360px;
+      margin: 0 auto;
+    }
+
+    /* Segmented Tabs */
+    .segmented {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      padding: 4px;
+      border-radius: 18px;
+      background: var(--surface-soft);
+      border: 1.5px solid var(--border-soft);
+      gap: 4px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 10px 12px;
+      border-radius: 13px;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+    }
+
+    .seg-btn.active {
+      background: var(--ink);
+      color: var(--surface);
+      box-shadow: 0 3px 10px rgba(15, 15, 18, 0.14);
+    }
+
+    /* Search + Filter pills */
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 11px 38px 11px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.86rem;
+      outline: none;
+    }
+
+    .search-input::placeholder {
+      color: var(--muted);
+    }
+
+    .search-clear {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: none;
+      background: var(--surface-soft);
+      color: var(--ink);
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .search-clear.visible {
+      display: inline-flex;
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      scrollbar-width: none;
+    }
+
+    .filters::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-pill {
+      flex: 0 0 auto;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-soft);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 120ms ease, color 120ms ease, border-color 120ms ease;
+    }
+
+    .filter-pill.active {
+      background: var(--ink);
+      color: var(--surface);
+      border-color: var(--ink);
+    }
+
+    /* Merch Grid */
+    .merch-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .poster-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--ink);
+      text-align: left;
+      cursor: pointer;
+      transition: transform 140ms ease, box-shadow 140ms ease;
+    }
+
+    .poster-card:hover,
+    .poster-card:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(15, 15, 18, 0.11);
+      outline: none;
+    }
+
+    .poster-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 297 / 420;
+      background: var(--surface-soft);
+      overflow: hidden;
+      border-bottom: 1.5px solid var(--border-soft);
+    }
+
+    .poster-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .code-badge {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(15, 15, 18, 0.86);
+      color: #FFFDFA;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .poster-body {
+      padding: 11px 11px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .poster-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .poster-event {
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .handle-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      padding-top: 6px;
+      border-top: 1px solid var(--border-soft);
+    }
+
+    .handle-chip {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.69rem;
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 7px;
+      padding: 2px 6px;
+      color: var(--ink);
+      max-width: 100%;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* Artist List */
+    .artist-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .artist-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 13px 14px;
+      border-radius: 18px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      text-align: left;
+      cursor: pointer;
+      transition: transform 140ms ease, box-shadow 140ms ease;
+    }
+
+    .artist-row:hover,
+    .artist-row:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(15, 15, 18, 0.10);
+      outline: none;
+    }
+
+    .avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      color: #FFFDFA;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 46px;
+    }
+
+    .artist-info {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .artist-name-line {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .artist-name {
+      font-size: 0.94rem;
+      font-weight: 800;
+    }
+
+    .artist-handle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .role-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-top: 5px;
+    }
+
+    .role-tag {
+      font-size: 0.70rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      color: var(--ink);
+    }
+
+    .count-box {
+      text-align: right;
+      flex: 0 0 auto;
+    }
+
+    .count-num {
+      display: block;
+      font-size: 0.92rem;
+      font-weight: 800;
+    }
+
+    .count-lbl {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--muted);
+    }
+
+    /* Detail Views */
+    .detail-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-card);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .detail-poster-wrap {
+      position: relative;
+      width: 100%;
+      background: var(--surface-soft);
+      border-bottom: 1.5px solid var(--border-soft);
+      cursor: zoom-in;
+    }
+
+    .detail-poster-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .zoom-hint {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(15, 15, 18, 0.80);
+      color: #FFFDFA;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+
+    .detail-meta {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .detail-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .detail-head h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .status-pill {
+      flex: 0 0 auto;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #166534;
+      background: #ECFDF5;
+      color: #14532D;
+    }
+
+    .detail-sub {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .tags-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 4px;
+    }
+
+    .tag-pill {
+      font-size: 0.74rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    /* Section Header */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+
+    .section-head h3 {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .section-head span {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Credit Cards */
+    .credit-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 12px 13px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .credit-main {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      flex: 1 1 auto;
+      min-width: 0;
+      text-decoration: none;
+      color: var(--ink);
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-family: inherit;
+      text-align: left;
+    }
+
+    .credit-role {
+      font-size: 0.70rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .credit-name {
+      font-size: 0.94rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-top: 1px;
+    }
+
+    .ig-cta {
+      flex: 0 0 auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 9px 12px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--ink);
+      color: var(--surface);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 700;
+      transition: transform 130ms ease, background-color 130ms ease;
+    }
+
+    .ig-cta:hover {
+      transform: translateY(-1px);
+      background: var(--accent-hover);
+    }
+
+    /* Action buttons */
+    .actions-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .action-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: var(--radius-btn);
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 130ms ease, box-shadow 130ms ease, background-color 130ms ease;
+    }
+
+    .action-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(15, 15, 18, 0.09);
+    }
+
+    .action-btn.primary {
+      background: var(--ink);
+      color: var(--surface);
+    }
+
+    .action-btn.primary:hover {
+      background: var(--accent-hover);
+    }
+
+    .action-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    /* Artist Profile Card */
+    .artist-profile {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 24px 18px 20px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .artist-profile .avatar {
+      width: 72px;
+      height: 72px;
+      flex: 0 0 72px;
+      font-size: 1.25rem;
+    }
+
+    .artist-profile h2 {
+      font-size: 1.22rem;
+      font-weight: 800;
+    }
+
+    .artist-profile p {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.45;
+      max-width: 340px;
+    }
+
+    .artist-profile .actions-stack {
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 18px;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .footer a {
+      color: var(--ink);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(15, 15, 18, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 92vh;
+      border-radius: 14px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      z-index: 100;
+      background: var(--ink);
+      color: var(--surface);
+      padding: 11px 16px;
+      border-radius: 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      box-shadow: 0 12px 30px rgba(15, 15, 18, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease;
+      max-width: calc(100vw - 28px);
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <main id="app" class="app">
+    <div class="empty-state">Caricamento catalogo Merch e Artisti...</div>
+  </main>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Anteprima poster a schermo intero">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const state = {
+      items: [],
+      artistsById: {},
+      artistsList: [],
+      tab: "merch",        // "merch" | "artists"
+      series: "Tutti",
+      search: "",
+      view: "list",        // "list" | "item" | "artist"
+      selectedId: null
+    };
+
+    const appEl = document.getElementById("app");
+    const lightboxEl = document.getElementById("lightbox");
+    const lightboxImgEl = document.getElementById("lightbox-img");
+    const toastEl = document.getElementById("toast");
+
+    lightboxEl.addEventListener("click", () => {
+      lightboxEl.classList.remove("open");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") lightboxEl.classList.remove("open");
+    });
+
+    let toastTimer = null;
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2400);
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatDateIt(iso) {
+      if (!iso) return "";
+      const months = ["Gen", "Feb", "Mar", "Apr", "Mag", "Giu", "Lug", "Ago", "Set", "Ott", "Nov", "Dic"];
+      const parts = iso.split("-");
+      if (parts.length !== 3) return iso;
+      const m = parseInt(parts[1], 10) - 1;
+      const d = parseInt(parts[2], 10);
+      return `${d} ${months[m] || parts[1]} ${parts[0]}`;
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+        } else {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+        }
+        showToast(successMsg || `Copiato: ${text}`);
+      } catch (_) {
+        showToast(text);
+      }
+    }
+
+    async function shareCurrent(title, text) {
+      const url = window.location.href;
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, text, url });
+          return;
+        } catch (_) {}
+      }
+      copyText(url, "Link copiato negli appunti");
+    }
+
+    function parseHash() {
+      const raw = decodeURIComponent((window.location.hash || "").replace(/^#/, "")).trim();
+      if (!raw || raw === "merch") {
+        state.view = "list";
+        state.tab = "merch";
+        state.selectedId = null;
+        return;
+      }
+      if (raw === "artisti") {
+        state.view = "list";
+        state.tab = "artists";
+        state.selectedId = null;
+        return;
+      }
+      if (raw.startsWith("artista/")) {
+        const artistId = raw.slice("artista/".length);
+        if (state.artistsById[artistId]) {
+          state.view = "artist";
+          state.selectedId = artistId;
+          return;
+        }
+      }
+      const item = state.items.find((x) => x.id === raw || x.code.toLowerCase() === raw.toLowerCase());
+      if (item) {
+        state.view = "item";
+        state.selectedId = item.id;
+        return;
+      }
+      state.view = "list";
+      state.tab = "merch";
+      state.selectedId = null;
+    }
+
+    function goHash(hash) {
+      if (window.location.hash === hash) {
+        parseHash();
+        render();
+      } else {
+        window.location.hash = hash;
+      }
+    }
+
+    function renderTopbar(backHref, backLabel) {
+      return `
+        <header class="topbar">
+          <a class="pill-btn" href="${escapeHtml(backHref)}">${escapeHtml(backLabel)}</a>
+          <a class="brand-mini" href="../">
+            <img src="../assets/logo-icaro.png" alt="Logo Icaro" />
+            <span>ICARO</span>
+          </a>
+        </header>
+      `;
+    }
+
+    function renderFooter() {
+      return `
+        <footer class="footer">
+          <div><a href="../">@ICARO_GROUP</a> · movimento culturale</div>
+          <div>Sei un artista del catalogo e vuoi aggiornare bio o link? Scrivici in DM su <a href="https://www.instagram.com/icaro_group/" target="_blank" rel="noopener noreferrer">@icaro_group</a>.</div>
+        </footer>
+      `;
+    }
+
+    function getFilteredItems() {
+      const q = state.search.trim().toLowerCase();
+      return state.items.filter((item) => {
+        if (state.series !== "Tutti" && item.series !== state.series) return false;
+        if (!q) return true;
+        const creditStr = (item.credits || []).map((c) => {
+          const a = state.artistsById[c.artist_id];
+          return a ? `${a.name} ${a.handle} ${c.role}` : c.role;
+        }).join(" ").toLowerCase();
+        return (
+          item.title.toLowerCase().includes(q) ||
+          item.code.toLowerCase().includes(q) ||
+          item.event.toLowerCase().includes(q) ||
+          (item.tags || []).join(" ").toLowerCase().includes(q) ||
+          creditStr.includes(q)
+        );
+      });
+    }
+
+    function getFilteredArtists() {
+      const q = state.search.trim().toLowerCase();
+      return state.artistsList.filter((a) => {
+        if (!q) return true;
+        return (
+          a.name.toLowerCase().includes(q) ||
+          a.handle.toLowerCase().includes(q) ||
+          (a.roles || []).join(" ").toLowerCase().includes(q) ||
+          (a.bio || "").toLowerCase().includes(q)
+        );
+      });
+    }
+
+    function renderListContent() {
+      if (state.tab === "merch") {
+        const seriesOptions = ["Tutti", ...new Set(state.items.map((x) => x.series).filter(Boolean))];
+        const filtered = getFilteredItems();
+
+        return `
+          <div class="filters" role="tablist" aria-label="Filtra per serie">
+            ${seriesOptions.map((s) => `
+              <button type="button" class="filter-pill ${state.series === s ? "active" : ""}" data-series="${escapeHtml(s)}">
+                ${escapeHtml(s)}
+              </button>
+            `).join("")}
+          </div>
+
+          ${filtered.length === 0 ? `
+            <div class="empty-state">Nessun poster o merch trovato per questa ricerca.</div>
+          ` : `
+            <section class="merch-grid" aria-label="Catalogo Merch Artsy">
+              ${filtered.map((item) => {
+                const handles = (item.credits || [])
+                  .map((c) => state.artistsById[c.artist_id]?.handle)
+                  .filter(Boolean);
+                const uniqueHandles = [...new Set(handles)];
+                return `
+                  <a class="poster-card" href="#${escapeHtml(item.id)}">
+                    <div class="poster-thumb">
+                      <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+                      <span class="code-badge">${escapeHtml(item.code)}</span>
+                    </div>
+                    <div class="poster-body">
+                      <div>
+                        <div class="poster-title">${escapeHtml(item.title)}</div>
+                        <div class="poster-event">${escapeHtml(item.event)}</div>
+                      </div>
+                      <div class="handle-chips">
+                        ${uniqueHandles.map((h) => `<span class="handle-chip">${escapeHtml(h)}</span>`).join("")}
+                      </div>
+                    </div>
+                  </a>
+                `;
+              }).join("")}
+            </section>
+          `}
+        `;
+      } else {
+        const filtered = getFilteredArtists();
+        return filtered.length === 0 ? `
+          <div class="empty-state">Nessun artista trovato per questa ricerca.</div>
+        ` : `
+          <section class="artist-list" aria-label="Directory Artisti Artsy">
+            ${filtered.map((a) => {
+              const works = state.items.filter((item) =>
+                (item.credits || []).some((c) => c.artist_id === a.id)
+              );
+              return `
+                <a class="artist-row" href="#artista/${escapeHtml(a.id)}">
+                  <div class="avatar" style="background:${escapeHtml(a.accent || "#18181B")}">${escapeHtml(a.initials || "IC")}</div>
+                  <div class="artist-info">
+                    <div class="artist-name-line">
+                      <span class="artist-name">${escapeHtml(a.name)}</span>
+                      <span class="artist-handle">${escapeHtml(a.handle)}</span>
+                    </div>
+                    <div class="role-tags">
+                      ${(a.roles || []).map((r) => `<span class="role-tag">${escapeHtml(r)}</span>`).join("")}
+                    </div>
+                  </div>
+                  <div class="count-box">
+                    <span class="count-num">${works.length}</span>
+                    <span class="count-lbl">${works.length === 1 ? "opera" : "opere"}</span>
+                  </div>
+                </a>
+              `;
+            }).join("")}
+          </section>
+        `;
+      }
+    }
+
+    function renderListView() {
+      const placeholder = state.tab === "merch"
+        ? "Cerca poster, #02, evento o @artista..."
+        : "Cerca artista, @handle o ruolo...";
+
+      appEl.innerHTML = `
+        ${renderTopbar("../", "← Link Hub")}
+
+        <section class="hero">
+          <h1>Merch e Artisti</h1>
+          <p>Hai preso un poster o uno sticker di Artsy? Tocca l'opera per scoprire chi l'ha creata, seguirne il profilo Instagram e taggare gli autori.</p>
+        </section>
+
+        <div class="segmented" role="tablist">
+          <button type="button" class="seg-btn ${state.tab === "merch" ? "active" : ""}" id="tab-merch">
+            Merch (${state.items.length})
+          </button>
+          <button type="button" class="seg-btn ${state.tab === "artists" ? "active" : ""}" id="tab-artists">
+            Artisti (${state.artistsList.length})
+          </button>
+        </div>
+
+        <div class="search-wrap">
+          <input id="search-input" class="search-input" type="search" value="${escapeHtml(state.search)}" placeholder="${escapeHtml(placeholder)}" aria-label="Cerca nel catalogo" />
+          <button id="search-clear" type="button" class="search-clear ${state.search ? "visible" : ""}" aria-label="Pulisci ricerca">×</button>
+        </div>
+
+        <div id="list-dynamic" style="display:flex;flex-direction:column;gap:12px;">
+          ${renderListContent()}
+        </div>
+
+        ${renderFooter()}
+      `;
+
+      document.getElementById("tab-merch").addEventListener("click", () => goHash("#merch"));
+      document.getElementById("tab-artists").addEventListener("click", () => goHash("#artisti"));
+
+      const searchInput = document.getElementById("search-input");
+      const searchClear = document.getElementById("search-clear");
+      searchInput.addEventListener("input", (e) => {
+        state.search = e.target.value;
+        searchClear.classList.toggle("visible", Boolean(state.search));
+        updateDynamicListOnly();
+      });
+      searchClear.addEventListener("click", () => {
+        state.search = "";
+        searchInput.value = "";
+        searchClear.classList.remove("visible");
+        updateDynamicListOnly();
+        searchInput.focus();
+      });
+
+      bindFilterButtons();
+    }
+
+    function bindFilterButtons() {
+      document.querySelectorAll("[data-series]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.series = btn.getAttribute("data-series");
+          updateDynamicListOnly();
+        });
+      });
+    }
+
+    function updateDynamicListOnly() {
+      const container = document.getElementById("list-dynamic");
+      if (!container) return;
+      container.innerHTML = renderListContent();
+      bindFilterButtons();
+    }
+
+    function renderItemView() {
+      const item = state.items.find((x) => x.id === state.selectedId);
+      if (!item) {
+        goHash("#merch");
+        return;
+      }
+
+      const creditHandles = ["@icaro_group", ...(item.credits || []).map((c) => state.artistsById[c.artist_id]?.handle).filter(Boolean)];
+      const tagString = [...new Set(creditHandles)].join(" ");
+
+      appEl.innerHTML = `
+        ${renderTopbar("#merch", "← Tutti i poster")}
+
+        <article class="detail-card">
+          <div class="detail-poster-wrap" id="zoom-trigger">
+            <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" />
+            <span class="code-badge">${escapeHtml(item.code)}</span>
+            <span class="zoom-hint">Tocca per ingrandire</span>
+          </div>
+          <div class="detail-meta">
+            <div class="detail-head">
+              <h2>${escapeHtml(item.title)}</h2>
+              ${item.status_label ? `<span class="status-pill">${escapeHtml(item.status_label)}</span>` : ""}
+            </div>
+            <div class="detail-sub">${escapeHtml(item.event)} · ${escapeHtml(formatDateIt(item.date))}</div>
+            <div class="detail-sub">${escapeHtml(item.format)}</div>
+            <div class="tags-row">
+              ${(item.tags || []).map((t) => `<span class="tag-pill">#${escapeHtml(t)}</span>`).join("")}
+            </div>
+          </div>
+        </article>
+
+        <div class="section-head">
+          <h3>Creato da</h3>
+          <span>Tocca il nome per la scheda artista</span>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          ${(item.credits || []).map((c) => {
+            const a = state.artistsById[c.artist_id];
+            if (!a) return "";
+            const igLink = (a.links || []).find((l) => l.type === "instagram") || (a.links || [])[0];
+            return `
+              <div class="credit-card">
+                <a class="credit-main" href="#artista/${escapeHtml(a.id)}">
+                  <div class="avatar" style="background:${escapeHtml(a.accent || "#18181B")}">${escapeHtml(a.initials || "IC")}</div>
+                  <div style="min-width:0;">
+                    <div class="credit-role">${escapeHtml(c.role)}</div>
+                    <div class="credit-name">${escapeHtml(a.name)}</div>
+                    <div class="artist-handle">${escapeHtml(a.handle)}</div>
+                  </div>
+                </a>
+                ${igLink ? `
+                  <a class="ig-cta" href="${escapeHtml(igLink.url)}" target="_blank" rel="noopener noreferrer">
+                    IG ↗
+                  </a>
+                ` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+
+        <div class="actions-stack">
+          <button type="button" class="action-btn primary" id="copy-tags-btn">
+            Copia tag per le tue Storie IG
+          </button>
+          <div class="action-row-2">
+            ${item.ig_post ? `
+              <a class="action-btn" href="${escapeHtml(item.ig_post)}" target="_blank" rel="noopener noreferrer">
+                Post IG ↗
+              </a>
+            ` : `<span></span>`}
+            <button type="button" class="action-btn" id="share-item-btn">
+              Condividi link
+            </button>
+          </div>
+        </div>
+
+        ${renderFooter()}
+      `;
+
+      document.getElementById("zoom-trigger").addEventListener("click", () => {
+        lightboxImgEl.src = item.image;
+        lightboxImgEl.alt = item.title;
+        lightboxEl.classList.add("open");
+      });
+
+      document.getElementById("copy-tags-btn").addEventListener("click", () => {
+        copyText(tagString, `Tag copiati: ${tagString}`);
+      });
+
+      document.getElementById("share-item-btn").addEventListener("click", () => {
+        shareCurrent(`ICARO · ${item.title}`, `Scopri chi ha realizzato ${item.title} (${tagString})`);
+      });
+    }
+
+    function renderArtistView() {
+      const a = state.artistsById[state.selectedId];
+      if (!a) {
+        goHash("#artisti");
+        return;
+      }
+
+      const works = state.items.filter((item) =>
+        (item.credits || []).some((c) => c.artist_id === a.id)
+      );
+
+      appEl.innerHTML = `
+        ${renderTopbar("#artisti", "← Tutti gli artisti")}
+
+        <section class="artist-profile">
+          <div class="avatar" style="background:${escapeHtml(a.accent || "#18181B")}">${escapeHtml(a.initials || "IC")}</div>
+          <div>
+            <h2>${escapeHtml(a.name)}</h2>
+            <div class="artist-handle">${escapeHtml(a.handle)}</div>
+          </div>
+          ${a.bio ? `<p>${escapeHtml(a.bio)}</p>` : ""}
+          <div class="role-tags" style="justify-content:center;">
+            ${(a.roles || []).map((r) => `<span class="role-tag">${escapeHtml(r)}</span>`).join("")}
+          </div>
+
+          <div class="actions-stack">
+            ${(a.links || []).map((l, idx) => `
+              <a class="action-btn ${idx === 0 ? "primary" : ""}" href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">
+                ${escapeHtml(l.label)} ↗
+              </a>
+            `).join("")}
+            <div class="action-row-2">
+              <button type="button" class="action-btn" id="copy-handle-btn">
+                Copia ${escapeHtml(a.handle)}
+              </button>
+              <button type="button" class="action-btn" id="share-artist-btn">
+                Condividi profilo
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <div class="section-head">
+          <h3>Opere in catalogo (${works.length})</h3>
+          <span>Artsy · ICARO</span>
+        </div>
+
+        <section class="merch-grid">
+          ${works.map((item) => {
+            const myRole = (item.credits || []).find((c) => c.artist_id === a.id)?.role || "";
+            return `
+              <a class="poster-card" href="#${escapeHtml(item.id)}">
+                <div class="poster-thumb">
+                  <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
+                  <span class="code-badge">${escapeHtml(item.code)}</span>
+                </div>
+                <div class="poster-body">
+                  <div>
+                    <div class="poster-title">${escapeHtml(item.title)}</div>
+                    <div class="poster-event">${escapeHtml(myRole)}</div>
+                  </div>
+                </div>
+              </a>
+            `;
+          }).join("")}
+        </section>
+
+        ${renderFooter()}
+      `;
+
+      document.getElementById("copy-handle-btn").addEventListener("click", () => {
+        copyText(a.handle, `Handle copiato: ${a.handle}`);
+      });
+
+      document.getElementById("share-artist-btn").addEventListener("click", () => {
+        shareCurrent(`ICARO · ${a.name} (${a.handle})`, `Scopri le opere di ${a.name} (${a.handle}) per Artsy`);
+      });
+    }
+
+    function render() {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      if (state.view === "item") renderItemView();
+      else if (state.view === "artist") renderArtistView();
+      else renderListView();
+    }
+
+    async function init() {
+      try {
+        const [merchRes, artistsRes] = await Promise.all([
+          fetch("../data/merch.json", { cache: "no-store" }),
+          fetch("../data/artists.json", { cache: "no-store" })
+        ]);
+        if (!merchRes.ok || !artistsRes.ok) throw new Error("Impossibile caricare i file dati.");
+        const merchData = await merchRes.json();
+        const artistsData = await artistsRes.json();
+
+        state.items = Array.isArray(merchData.items) ? merchData.items : [];
+        state.artistsList = Array.isArray(artistsData.artists) ? artistsData.artists : [];
+        state.artistsById = {};
+        for (const a of state.artistsList) {
+          if (a && a.id) state.artistsById[a.id] = a;
+        }
+
+        parseHash();
+        render();
+        window.addEventListener("hashchange", () => {
+          parseHash();
+          render();
+        });
+      } catch (err) {
+        appEl.innerHTML = `
+          ${renderTopbar("../", "← Link Hub")}
+          <div class="empty-state">Errore nel caricamento del catalogo. Riprova tra qualche secondo.</div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

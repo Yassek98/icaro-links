@@ -32,6 +32,16 @@
       "icon": "heart",
       "primary": false,
       "active": true
+    },
+    {
+      "id": "merch-artisti",
+      "title": "Merch e Artisti",
+      "subtitle": "Poster Artsy, crediti e profili Instagram degli artisti",
+      "url": "merch/",
+      "icon": "gallery",
+      "primary": false,
+      "external": false,
+      "active": true
     }
   ]
 }
