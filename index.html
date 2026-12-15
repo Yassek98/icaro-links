@@ -291,7 +291,7 @@
         }
 
         if (Array.isArray(data.links)) {
-          const activeLinks = data.links.filter((item) => item && item.active !== false && item.url);
+          const activeLinks = data.links.filter((item) => item && item.active !== false && item.url && (!item.expiresAt || Date.now() < Date.parse(item.expiresAt)));
           const container = document.getElementById("links-container");
           container.innerHTML = "";
 

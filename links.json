@@ -7,6 +7,16 @@
   },
   "links": [
     {
+      "id": "prenotazione-psicodramma",
+      "title": "Prenotazione esperienza psicodramma",
+      "subtitle": "Artsy ad Antro · 19 dicembre · 18:00–19:30",
+      "url": "https://tally.so/r/WJN6lv",
+      "icon": "ticket",
+      "primary": false,
+      "active": true,
+      "expiresAt": "2026-12-20T00:00:00+01:00"
+    },
+    {
       "id": "instagram",
       "title": "Instagram · @icaro_group",
       "subtitle": "Eventi, locandine, community e aggiornamenti",
